@@ -1,5 +1,8 @@
 # poly-ms-orders
 
+Part of the [**poly-ms**](https://github.com/juristr/poly-ms) microservices suite, alongside
+**poly-ms-auth** (`:3001`) and **poly-ms-products** (`:3002`).
+
 PolyShop **orders** service (port `3003`). The consumer hub: it owns guest carts
 and checkout, and validates everything by calling the other services over HTTP.
 
