@@ -1,5 +1,7 @@
 # poly-ms-orders
 
+> **Polygraph session:** [impl-cancel-order](https://snapshot.app.trypolygraph.com/orgs/69d94d95f9de2b9cbf80f6c5/sessions/impl-cancel-order-568d33ca) — cross-repo coordination for the PolyShop services.
+
 PolyShop **orders** service (port `3003`). The consumer hub: it owns guest carts
 and checkout, and validates everything by calling the other services over HTTP.
 
